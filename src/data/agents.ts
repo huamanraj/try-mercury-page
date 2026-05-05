@@ -8,28 +8,8 @@ export type AgentDefinition = {
 
 export const agents: AgentDefinition[] = [
   {
-    id: 'cae3c8af-dbad-4f6d-9332-ec3fbead93d5',
-    label: 'Appointment Scheduling',
-    languages: ['hi'],
-  },
-  {
-    id: '912bb679-9207-4e84-86c7-ec3fff929c1e',
-    label: 'Virtual Receptionist',
-    languages: ['hi'],
-  },
-  {
-    id: '7b26ca2e-f304-4be3-a851-38a677d5b184',
-    label: 'Outbound Sales',
-    languages: ['hi'],
-  },
-  {
-    id: '89a6f4db-d861-411a-8383-33323af8fa7e',
-    label: 'Virtual Receptionist',
-    languages: ['en'],
-  },
-  {
-    id: 'b938a95e-910c-42d6-9069-cf5fff4f8ec0',
-    label: 'Appointment Scheduling',
+    id: 'f0f2a105-928c-4fe5-8f1e-f563a6fcdec0',
+    label: 'Outbound Sales / Cold Call',
     languages: ['en'],
   },
   {
@@ -43,9 +23,29 @@ export const agents: AgentDefinition[] = [
     languages: ['en'],
   },
   {
-    id: 'f0f2a105-928c-4fe5-8f1e-f563a6fcdec0',
-    label: 'Outbound Sales / Cold Call',
+    id: 'b938a95e-910c-42d6-9069-cf5fff4f8ec0',
+    label: 'Appointment Scheduling',
     languages: ['en'],
+  },
+  {
+    id: '89a6f4db-d861-411a-8383-33323af8fa7e',
+    label: 'Virtual Receptionist',
+    languages: ['en'],
+  },
+  {
+    id: '7b26ca2e-f304-4be3-a851-38a677d5b184',
+    label: 'Outbound Sales',
+    languages: ['hi'],
+  },
+  {
+    id: 'cae3c8af-dbad-4f6d-9332-ec3fbead93d5',
+    label: 'Appointment Scheduling',
+    languages: ['hi'],
+  },
+  {
+    id: '912bb679-9207-4e84-86c7-ec3fff929c1e',
+    label: 'Virtual Receptionist',
+    languages: ['hi'],
   },
 ];
 
