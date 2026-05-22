@@ -13,6 +13,11 @@ export const agents: AgentDefinition[] = [
     languages: ['en'],
   },
   {
+    id: '3658306e-1013-4c6b-9ce5-c260ce865714',
+    label: 'HR Screening',
+    languages: ['en'],
+  },
+  {
     id: 'e44c204f-8ffb-4778-a10d-74da6f3cc886',
     label: 'Lead Qualification',
     languages: ['en'],
